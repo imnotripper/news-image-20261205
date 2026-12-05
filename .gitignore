@@ -1,0 +1,9 @@
+# kit + build artifacts: never part of the entry snapshot
+news-image-20261205-kit/
+kit.tar.gz
+transcripts.tar.gz
+muse-usage.jsonl
+media-generation-mockup-*
+mockup.png
+mockup_wireframe.py
+__pycache__/
